@@ -1,0 +1,16 @@
+.page-title-wrap{
+    overflow: hidden;
+    &:after{
+        content: "";
+        position: absolute;
+        background-image: url("../images/leaves.png");
+        height: 15rem;
+        width: 15rem;
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: bottom;
+        top: 0;
+        right: 100px;
+        opacity: 0.1;
+    }
+}

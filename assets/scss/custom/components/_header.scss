@@ -1,0 +1,17 @@
+.nav-link{
+    color: $dark;
+    &:hover{
+        color:$warning;
+    }
+}
+.contact-info{
+    padding-left:20px;
+} 
+@media screen and (max-width:768px){
+    header .button{
+        width: 100%;
+    }
+    .contact-info{
+        padding-left: 11px;
+    }
+}
